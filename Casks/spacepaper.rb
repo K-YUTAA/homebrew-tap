@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "spacepaper" do
-  version "1.1.1"
-  sha256 "a718834bede36b8ab9883bd1fa3449a52e67554b9ddb5676684c1b41c89dfc18"
+  version "1.1.2"
+  sha256 "a18965487986c9b28f61d2c10f789ef6430835e04c5faff541068ec20e9c879b"
 
   url "https://github.com/K-YUTAA/spacepaper/releases/download/v#{version}/SpacePaper-#{version}-universal.zip"
   name "SpacePaper"
