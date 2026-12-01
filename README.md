@@ -94,7 +94,7 @@ brew install --cask --adopt obs
 
 ### CLIから操作
 
-Homebrewでインストールすると、`pairwave`コマンドも使えます。初回のOBS収録権限・マイク・保存先はアプリで設定してください。CLIはアプリと同じ設定を使います。
+Homebrewでインストールすると、`pairwave`コマンドも使えます。公証していない試用ビルドのため、初回はFinderからPairwaveを開いてmacOSの起動確認を済ませ、OBS収録権限・マイク・保存先をアプリで設定してください。ダウンロード直後にCLIだけを実行すると、macOSが実行を止める場合があります。CLIはアプリと同じ設定を使います。
 
 ```sh
 pairwave start                   # 録音を開始。必要ならアプリとOBSを起動
