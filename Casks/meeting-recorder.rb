@@ -1,8 +1,8 @@
 cask "meeting-recorder" do
-  version "1.6.0"
-  sha256 "52575fcf9c723e55debcaf3eb7d94483c85aba57dbfc67f49389cbdaa8ab3c47"
+  version "1.6.1"
+  sha256 "9f2499b67c3ad573cc57f901efd5c83b5257a6e29b057c815931961793afb2f0"
 
-  url "https://github.com/K-YUTAA/homebrew-tap/releases/download/v1.6.0/pairwave-macos.zip"
+  url "https://github.com/K-YUTAA/homebrew-tap/releases/download/v1.6.1/pairwave-macos.zip"
   name "Pairwave"
   desc "Menu bar controller for microphone and desktop audio recording with OBS"
   homepage "https://github.com/K-YUTAA/homebrew-tap"
@@ -12,7 +12,7 @@ cask "meeting-recorder" do
   depends_on macos: :sonoma
 
   app "Pairwave.app"
-  binary "#{appdir}/Pairwave.app/Contents/MacOS/pairwave"
+  binary "#{appdir}/Pairwave.app/Contents/Resources/pairwave"
 
   caveats <<~EOS
     Open OBS once to complete its initial setup, then quit it before the
