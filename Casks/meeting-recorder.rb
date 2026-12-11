@@ -1,8 +1,8 @@
 cask "meeting-recorder" do
-  version "1.6.1"
-  sha256 "9f2499b67c3ad573cc57f901efd5c83b5257a6e29b057c815931961793afb2f0"
+  version "1.6.2"
+  sha256 "33a10fe1ecb75e4eff54d766453d1fb0822b6af5192f0600af51a6517ea328e1"
 
-  url "https://github.com/K-YUTAA/homebrew-tap/releases/download/v1.6.1/pairwave-macos.zip"
+  url "https://github.com/K-YUTAA/homebrew-tap/releases/download/v1.6.2/pairwave-macos.zip"
   name "Pairwave"
   desc "Menu bar controller for microphone and desktop audio recording with OBS"
   homepage "https://github.com/K-YUTAA/homebrew-tap"
